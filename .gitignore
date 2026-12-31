@@ -1,0 +1,24 @@
+# Operating system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Environment files (if a backend is added later)
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output (if added later)
+node_modules/
+dist/
+build/
